@@ -77,8 +77,8 @@ modules:
         dest-filename: bitwarden.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-bitwarden_2026.11.0_x64.tar.gz
-        sha256: 59def17f6ffa472a37e71f17d08d235ca8bea816ec11c3eb776f2b6be6247119
+        url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden_2026.11.1_x64.tar.gz
+        sha256: 3b45233216b7a895f2ef9fc9f87caae68967778a18bdddd3f5af82ad1b2f7ebf
         x-checker-data:
           type: anitya
           project-id: 179174
@@ -88,8 +88,8 @@ modules:
         dest-filename: bitwarden.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-bitwarden_2026.11.0_arm64.tar.gz
-        sha256: 13b7500c2b300aa64eda238bfac2c20170958eae4b89e3e9b0661ccc87b767ff
+        url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden_2026.11.1_arm64.tar.gz
+        sha256: 9775f8047d44061958d68b5d3a3030322a2f6df5f9c177a54b0840f24792ebf1
         x-checker-data:
           type: anitya
           project-id: 179174
@@ -110,8 +110,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-oss-linux-2026.11.1.zip
-        sha256: 242d77fa741230cbc2f4972eecfc709c73e431cb46adfbd6dade1f367e5a5262
+        url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-oss-linux-2026.11.2.zip
+        sha256: c03ed7f6612a39e9850b53db9154358e301679a162b06f31acd428be3fa6bd88
         x-checker-data:
           type: anitya
           project-id: 229011
