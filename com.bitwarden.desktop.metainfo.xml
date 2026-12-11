@@ -53,8 +53,11 @@
   </developer>
   <update_contact>hello@bitwarden.com</update_contact>
   <releases>
-    <release version="2026.11.0" date="2026-11-19">
+    <release version="2026.11.1" date="2026-12-10">
       <description></description>
+    </release>
+    <release version="2026.11.0" date="2026-11-19">
+      <description/>
     </release>
     <release version="2026.10.4" date="2026-11-05">
       <description/>
