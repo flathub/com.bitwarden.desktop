@@ -42,6 +42,7 @@ finish-args:
   - --filesystem=~/.var/app/org.chromium.Chromium/config/chromium/NativeMessagingHosts/
   - --filesystem=~/.var/app/com.google.Chrome/config/google-chrome/NativeMessagingHosts/
   - --filesystem=~/.var/app/com.microsoft.Edge/config/microsoft-edge/NativeMessagingHosts/
+  - --filesystem=~/.var/app/com.vivaldi.Vivaldi/config/vivaldi/NativeMessagingHosts/
   # Firefox does not create NMHS directory by default
   - --filesystem=~/.var/app/org.mozilla.firefox/.mozilla/
 rename-desktop-file: bitwarden.desktop
@@ -77,8 +78,8 @@ modules:
         dest-filename: bitwarden.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-bitwarden_2026.11.0_x64.tar.gz
-        sha256: 59def17f6ffa472a37e71f17d08d235ca8bea816ec11c3eb776f2b6be6247119
+        url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-bitwarden_2026.11.2_x64.tar.gz
+        sha256: d5d330fb7c07cda2f0bb5c200f414690f4f21780d86ae4dc5e926c8e14649eb7
         x-checker-data:
           type: anitya
           project-id: 179174
@@ -88,8 +89,8 @@ modules:
         dest-filename: bitwarden.tar.gz
         only-arches:
           - aarch64
-        url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-bitwarden_2026.11.0_arm64.tar.gz
-        sha256: 13b7500c2b300aa64eda238bfac2c20170958eae4b89e3e9b0661ccc87b767ff
+        url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-bitwarden_2026.11.2_arm64.tar.gz
+        sha256: 36738fb73c5f1eac126868a64c2c8ce4eca5aafcd98e8dcbfbbe55bd20f0f5f3
         x-checker-data:
           type: anitya
           project-id: 179174
@@ -110,8 +111,8 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-oss-linux-2026.11.1.zip
-        sha256: 242d77fa741230cbc2f4972eecfc709c73e431cb46adfbd6dade1f367e5a5262
+        url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-oss-linux-2026.11.2.zip
+        sha256: c03ed7f6612a39e9850b53db9154358e301679a162b06f31acd428be3fa6bd88
         x-checker-data:
           type: anitya
           project-id: 229011
