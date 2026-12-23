@@ -6,30 +6,41 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary=https://raw.githubusercontent.com/bitwarden/clients/refs/heads/main/LICENSE_BITWARDEN.txt</project_license>
   <name>Bitwarden Password Manager</name>
+  <name xml:lang="et">Bitwarden - salasõnahaldur</name>
   <summary>Secure your digital life</summary>
+  <summary xml:lang="et">Hoia oma digitaalne elu turvalisena</summary>
   <description>
     <p>
       Bitwarden is an open source password manager that secures your accounts
       and protects from hackers and data breaches. Generate, save, and
       autofill strong passwords for every account on every device.
     </p>
+    <p xml:lang="et">Bitwarden on avatud lähtekoodiga salasõnahaldur, mis tagab sinu kasutajakontode turvalisuse ja kaitseb sind häkkerite ja andmelekete eest. Loo, salvesta ja täida automaatselt tugevaid salasõnu iga kasutajakonto jaoks igas seadmes.</p>
     <p>
       Keep passwords, passkeys, cards, secure notes, SSH keys, and identities
       in an end-to-end encrypted vault that syncs across your phone, tablet,
       computer, and every major browser.
     </p>
+    <p xml:lang="et">Hoia salasõnu, pääsuvõtmeid, kaarte, turvalisi märkmeid, SSH-võtmeid ja identiteete läbivalt krüptitud hoidlas, mida sünkroonitakse sinu telefoni, tahvelarvuti, arvuti ja kõigi levinumate brauserite vahel.</p>
     <p>Features:</p>
+    <p xml:lang="et">Funktsionaalsus:</p>
     <ul>
       <li>Autofill logins and passkeys</li>
+      <li xml:lang="et">Kasutajanimede/salasõnade ja pääsuvõtmete automaattäide</li>
       <li>Generate strong passwords, usernames, and email aliases</li>
+      <li xml:lang="et">Saad luua tugevaid salasõnu, kasutajanimesid ja e-posti aliasi</li>
       <li>Share logins with family or friends, or send encrypted text through a secure link</li>
+      <li xml:lang="et">Võid jagada sisselogimise andmeid pere ja sõpradega või edastada krüptitud teksti turvalise lingi abil</li>
       <li>Store unlimited passwords and sync across unlimited devices</li>
+      <li xml:lang="et">Sünkrooni piiramatul arvul salasõnu piiramatul arvul seadmetesse</li>
       <li>Choose between cloud or self-host deployments</li>
+      <li xml:lang="et">Võid kasutada nii pilvemajutust kui oma serverit</li>
     </ul>
     <p>
       Bitwarden code is open source and can be viewed by anyone. Third-party
       security audits are published annually.
     </p>
+    <p xml:lang="et">Bitwardeni on avatud lähtekoodiga ja igaüks saab seda vaadata. Kolmandate osapoolte turvaauditeid avaldatakse igal aastal.</p>
   </description>
   <categories>
     <category>Utility</category>
@@ -38,6 +49,7 @@
     <screenshot type="default">
       <image>https://bitwarden.com/assets/4GZ7LUtDQsOyxu4rjMnsIS/b08d9cdb78b2795f8aeecc350b64b879/flathub-1-linux.png</image>
       <caption>Bitwarden Password Manager for secure credential management on all your devices</caption>
+      <caption xml:lang="et">Bitwardeni salasõnahaldur sobib autentimiseks vajalike andmete halduseks kõikides sinu seadmetes</caption>
     </screenshot>
   </screenshots>
   <url type="homepage">https://www.bitwarden.com/</url>
@@ -50,6 +62,7 @@
   <url type="contribute">https://contributing.bitwarden.com/</url>
   <developer id="com.bitwarden">
     <name>Bitwarden Inc.</name>
+    <name xml:lang="et">Bitwarden Inc.</name>
   </developer>
   <update_contact>hello@bitwarden.com</update_contact>
   <releases>
@@ -123,5 +136,11 @@
     <keyword>password manager</keyword>
     <keyword>secure password storage</keyword>
     <keyword>password generator</keyword>
+    <keyword xml:lang="et">salasõnahaldur</keyword>
+    <keyword xml:lang="et">paroolihaldur</keyword>
+    <keyword xml:lang="et">salasõnad</keyword>
+    <keyword xml:lang="et">paroolid</keyword>
+    <keyword xml:lang="et">salasõnade hoidmine</keyword>
+    <keyword xml:lang="et">salasõnade loomine</keyword>
   </keywords>
 </component>
