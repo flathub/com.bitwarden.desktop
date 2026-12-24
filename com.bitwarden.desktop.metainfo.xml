@@ -6,8 +6,10 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary=https://raw.githubusercontent.com/bitwarden/clients/refs/heads/main/LICENSE_BITWARDEN.txt</project_license>
   <name>Bitwarden Password Manager</name>
+  <name xml:lang="de">Bitwarden Passwortmanager</name>
   <name xml:lang="et">Bitwarden - salasõnahaldur</name>
   <summary>Secure your digital life</summary>
+  <summary xml:lang="de">Sichere dein digitales Leben</summary>
   <summary xml:lang="et">Hoia oma digitaalne elu turvalisena</summary>
   <description>
     <p>
@@ -142,5 +144,8 @@
     <keyword xml:lang="et">paroolid</keyword>
     <keyword xml:lang="et">salasõnade hoidmine</keyword>
     <keyword xml:lang="et">salasõnade loomine</keyword>
+    <keyword xml:lang="de">passwortmanager</keyword>
+    <keyword xml:lang="de">sicherer passwort speicher</keyword>
+    <keyword xml:lang="de">passwort generator</keyword>
   </keywords>
 </component>
